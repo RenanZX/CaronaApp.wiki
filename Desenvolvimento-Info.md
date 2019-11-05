@@ -21,4 +21,4 @@ Adotamos este template para criar estorias:
 Mais informações a respeito podem ser consultadas neste [guia](https://github.com/AlphaFounders/style-guide/blob/master/agile-user-story.md)
 
 ## Linguagem Ruby on Rails
-A linguagem adotada pela equipe, é a linguagem ruby on rails, é necessário que siga o [Estilo de Codificação](https://github.com/RenanZX/CaronaApp/wiki/Estilo-de-Codifica%C3%A7%C3%A3o) definido pela equipe, também é possível consultar o documento [cheetsheets](https://gist.github.com/mdang/95b4f54cadf12e7e0415) para o auxílio na implementação das estórias.
+A linguagem adotada pela equipe, é a linguagem ruby on rails, é necessário que siga o [Estilo de Codificação](https://github.com/RenanZX/CaronaApp/wiki/Estilo-de-Codifica%C3%A7%C3%A3o) definido pela equipe, também pode ser consultado o documento [cheetsheets](https://gist.github.com/mdang/95b4f54cadf12e7e0415) para o auxílio na implementação das estórias.
