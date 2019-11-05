@@ -1,1 +1,0 @@
-O processo adotado pela equipe de desenvolvimento foi a de [desenvolvimento ágil](https://pt.wikipedia.org/wiki/Desenvolvimento_%C3%A1gil_de_software), acolhemos o método ágil por ser o método mais eficaz em alguns aspectos em relação produtividade.
