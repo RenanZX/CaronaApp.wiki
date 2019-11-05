@@ -21,8 +21,8 @@ describe "A User (in general)" do
 end
 ```
 
-#### Instalação
-Para a instalação recomendamos que consulte o repositório do [github](https://github.com/rspec/rspec), para mais informações sobre o uso da ferramenta é possível consultar o documento [cheetsheets](https://devhints.io/rspec) contendo todos os comandos necessários para sua utilização. Em relação a formatação, adotamos este [guia de formatação.](https://github.com/rubocop-hq/rspec-style-guide)
+#### Instalação e Guias de Utilização
+Para a instalação recomendamos que consulte o repositório do [github](https://github.com/rspec/rspec), para mais informações sobre o uso da ferramenta é possível consultar o documento [cheetsheets](https://devhints.io/rspec) contendo alguns dos comandos necessários para sua utilização. Em relação a formatação, adotamos este [guia de formatação.](https://github.com/rubocop-hq/rspec-style-guide)
 
 ## BDD(Desenvolvimento Guiado a Comportamento)
 [BDD ou Behavior Driven Development(Desenvolvimento Guiado por Comportamento)](https://pt.wikipedia.org/wiki/Behavior_Driven_Development), é um técnica que se assemelha com TDD, pois também está relacionada a verificação e validação de testes, no entanto no processo de desenvolvimento utiliza-se a linguagem natural que permite concentrar as razões pelas quais o código deve ser criado, não focando em detalhes técnicos.
