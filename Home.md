@@ -2,10 +2,10 @@
 
 CaronaApp é uma aplicação para caronas desenvolvida na linguagem [ruby on rails](https://rubyonrails.org/)
 
-## Usuários Info
+## Usuários
 [Relatar Defeitos](https://github.com/RenanZX/CaronaApp/wiki/Relatar-Defeitos)
 
-## Desenvolvedores Info
+## Desenvolvedores
 [Estilo de Codificação](https://github.com/RenanZX/CaronaApp/wiki/Estilo-de-Codifica%C3%A7%C3%A3o)
 
-[Processo de Desenvolvimento](https://github.com/RenanZX/CaronaApp/wiki/Processo-de-Desenvolvimento)
+[Desenvolvimento info](https://github.com/RenanZX/CaronaApp/wiki/Desenvolvimento-Info)
