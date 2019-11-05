@@ -1,6 +1,6 @@
 ### Formatação
 
-Todas as páginas da wiki são formatadas usando o padrão <a href="https://pt.wikipedia.org/wiki/Markdown">markdown</a>, para saber mais a respeito de como utilizá-la <a href="https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet">consulte esta página</a>
+Todas as páginas da wiki são formatadas usando o padrão [markdown](https://pt.wikipedia.org/wiki/Markdown), para saber mais a respeito de como utilizá-la [consulte esta página](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 					
 ### Criação de Artigos
 
