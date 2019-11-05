@@ -1,2 +1,1 @@
-## Requisitos
-Para a contribuição do projeto, o desenvolvedor precisará ter conhecimentos avançados na linguagem [ruby on rails](https://rubyonrails.org/) e também conhecimentos em manipulação de banco de dados SQL.
+O processo adotado pela equipe de desenvolvimento foi a de [desenvolvimento ágil](https://pt.wikipedia.org/wiki/Desenvolvimento_%C3%A1gil_de_software), acolhemos o método ágil por ser o método mais eficaz em alguns aspectos em relação produtividade.
