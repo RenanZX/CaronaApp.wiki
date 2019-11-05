@@ -31,17 +31,18 @@ Para a instalação recomendamos que consulte o repositório do [github](https:/
 Cucumber é uma ferramenta inteiramente BDD comumente utilizada na produção de aplicações em rails, com ela é possível a partir das estorias prover testes de acordo com a funcionalidade proposta pelas mesmas.
 
 #### Escrevendo Teste(Exemplo)
-```
-Funcionalidade: Autenticar Usuario
+```cucumber
+Feature: Autenticar Usuario
+    Um usuário com uma conta no CaronaApp gostaria de autenticá-la.
+    
+    Providenciar se ele possui uma conta valida, e checar se esta conta existe no banco de dados.
+    Scenario: Cenario 1
+        Given precondicoes
+        When acoes
+        Then resultados
 
-    A user with an account at a bank would like to withdraw money from an ATM.
-
-    Provided he has a valid account and debit or credit card, he should be allowed to make the transaction. The ATM will tend the requested amount of money, return his card, and subtract amount of the withdrawal from the user's account.
-
-    Scenario: Scenario 1
-        Given preconditions
-        When actions
-        Then results
+   Scenario: Cenario 2
+   ....
 ```
 
 #### Instalação e Guias de Utilização
