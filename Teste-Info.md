@@ -27,5 +27,7 @@ Para a instalação recomendamos que consulte o repositório do [github](https:/
 ## BDD(Desenvolvimento Guiado a Comportamento)
 [BDD ou Behavior Driven Development(Desenvolvimento Guiado por Comportamento)](https://pt.wikipedia.org/wiki/Behavior_Driven_Development), é um técnica que se assemelha com TDD, pois também está relacionada a verificação e validação de testes, no entanto no processo de desenvolvimento utiliza-se a linguagem natural que permite concentrar as razões pelas quais o código deve ser criado, não focando em detalhes técnicos.
 
+### Cucumber
+
 ## Cobertura de Testes
 Para checar se os testes foram cobertos na maior parte dos casos de uso relevantes do sistema e para que o mesmo esteja aceitável, utilizamos a ferramenta **SimpleCov** que basicamente faz a cobertura de todos os testes do sistema, a meta da equipe normalmente é manter a taxa 80% de cobertura, para que seja lançada uma nova versão do software.
