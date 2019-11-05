@@ -1,0 +1,2 @@
+## Requisitos
+Para a contribuição do projeto, o desenvolvedor precisará ter conhecimentos avançados na linguagem [ruby on rails](https://rubyonrails.org/) e também conhecimentos em manipulação de banco de dados SQL.
