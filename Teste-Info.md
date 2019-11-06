@@ -21,6 +21,31 @@ describe "A User (in general)" do
 end
 ```
 
+#### Realizando Testes
+
+Os testes podem ser executados através do comando:
+
+```
+rake spec
+```
+
+Também é possível listar os testes realizados, pelo comando:
+
+```
+rake -T spec
+```
+
+E caso seja necessário, também é possível rodar cada modelo de teste individualmente, pelo comando:
+
+```
+rake spec/models/meumodelo_spec.rb
+``` 
+
+Ou caso seja necessário é possível rodar um teste específico do modelo, pelo comando:
+```
+rake spec/models/mymodel_spec.rb:27 # roda o teste 27
+```
+
 #### Instalação e Guias de Utilização
 Para a instalação recomendamos que consulte o repositório do [github](https://github.com/rspec/rspec), para mais informações sobre o uso da ferramenta é possível consultar o documento [cheetsheets](https://devhints.io/rspec) contendo alguns dos comandos necessários para sua utilização. Em relação a formatação, adotamos este [guia de formatação.](https://github.com/rubocop-hq/rspec-style-guide)
 
