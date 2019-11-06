@@ -57,17 +57,38 @@ Cucumber é uma ferramenta inteiramente BDD comumente utilizada na produção de
 
 #### Escrevendo Teste(Exemplo)
 ```cucumber
-Feature: Autenticar Usuario
+# language: pt
+# coding: utf-8
+@autenticar
+Funcionalidade: Autenticar Usuario
     Um usuário com uma conta no CaronaApp gostaria de autenticá-la.
     
     Providenciar se ele possui uma conta valida, e checar se esta conta existe no banco de dados.
-    Scenario: Cenario 1
-        Given precondicoes
-        When acoes
-        Then resultados
+    Cenario: Cenario 1
+        Dado precondicoes
+        Quando acoes
+        Então resultados
 
-   Scenario: Cenario 2
+   Cenario2: Cenario 2
    ....
+```
+
+### Executando Testes
+
+É possível executar os testes realizados, através do comando:
+```
+cucumber
+```
+
+Individualmente é possível executar testes de cada arquivo ``.feature`` através das tags definidas no arquivo, assim o comando seria:
+
+```
+cucumber -t @nome_da_tag
+```
+No caso do exemplo mostrado, a tag definida foi ``@autenticar``, assim teremos que o comando será:
+
+```
+cucumber -t @autenticar
 ```
 
 #### Instalação e Guias de Utilização
