@@ -95,6 +95,7 @@ cucumber -t @autenticar
 + [Guia de Instalação](https://cucumber.io/docs/installation/ruby/)
 + [Documento CheetSheets](https://kolosek.com/cucumber-cheat-sheet/)
 + [Guia de Formatação](https://github.com/erran-r7/cucumber-style-guide)
++ [Execução de Testes](https://www.concrete.com.br/2018/08/20/cucumber-truques-e-dicas/)
 
 ## Cobertura de Testes
 Para checar se os testes foram cobertos na maior parte dos casos de uso relevantes do sistema e para que o mesmo esteja aceitável, utilizamos a ferramenta **SimpleCov** que basicamente faz a cobertura de todos os testes do sistema, a meta da equipe normalmente é manter a taxa 80% de cobertura, para que seja lançada uma nova versão do software.
