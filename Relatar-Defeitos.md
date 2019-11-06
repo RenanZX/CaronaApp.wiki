@@ -1,1 +1,1 @@
-Para a relatação de defeitos, é necessário que o usuário preencha um [formulário](http://form.com) colocando as informações necessárias para que a equipe possa avaliar o problema e possívelmente solucioná-lo em uma das versões do sistema.
+Para a relatação de defeitos, é necessário que o usuário preencha um [formulário](https://docs.google.com/forms/d/1GkyV9x5-x3d-7L04fE6xcMlcBYhvxdHSMdKioZXUBQY) colocando as informações necessárias para que a equipe possa avaliar o problema e possívelmente solucioná-lo em uma das versões do sistema.
