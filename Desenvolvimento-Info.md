@@ -24,5 +24,9 @@ Mais informações a respeito podem ser consultadas neste [guia](https://github.
 
 Sistema pelo qual a equipe utiliza para o controle de versões do sistema, é possível consultar [o guia para iniciantes](https://product.hubspot.com/blog/git-and-github-tutorial-for-beginners), para conhecer melhor a plataforma, a equipe também consulta este [guia rápido](https://rogerdudler.github.io/git-guide/index.pt_BR.html) para comandos de utilização do git, oque facilita bastante sua utilização. [Clique aqui](https://github.com/RenanZX/CaronaApp) para acessar o link do repositório do software.
 
+### Branches
+
+As branches normalmente são nomeadas de acordo com a funcionalidade a ser implementada, ou defeito a ser consertado, de preferência utilize `caixa baixa`, isso facilita a digitação e o acesso as branches do repositório.
+
 ## Linguagem Ruby on Rails
 A linguagem adotada pela equipe, é a linguagem ruby on rails, é necessário que siga o [Estilo de Codificação](https://github.com/RenanZX/CaronaApp/wiki/Estilo-de-Codifica%C3%A7%C3%A3o) definido pela equipe, também pode ser consultado o documento [cheetsheets](https://gist.github.com/mdang/95b4f54cadf12e7e0415) para o auxílio na implementação das estórias. Para os testes consulte a página de [informações sobre os testes](https://github.com/RenanZX/CaronaApp/wiki/Teste-Info) na própria wiki deste projeto.
