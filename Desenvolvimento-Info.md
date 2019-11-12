@@ -20,7 +20,7 @@ Adotamos este template para criar estorias:
 
 Mais informações a respeito podem ser consultadas neste [guia](https://github.com/AlphaFounders/style-guide/blob/master/agile-user-story.md)
 
-### Github
+## Github
 
 Sistema pelo qual a equipe utiliza para o controle de versões do sistema, é possível consultar [o guia para iniciantes](https://product.hubspot.com/blog/git-and-github-tutorial-for-beginners), para conhecer melhor a plataforma. A equipe também consulta este [guia rápido](https://rogerdudler.github.io/git-guide/index.pt_BR.html) para comandos de utilização e instalação do software git, oque facilita bastante sua utilização. [Clique aqui](https://github.com/RenanZX/CaronaApp) para acessar o link do repositório do software.
 
