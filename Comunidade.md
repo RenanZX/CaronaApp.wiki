@@ -1,6 +1,6 @@
 ## Readdit
 
-CaronaApp possui o seu próprio subreddit: [/r/CaronaApp](https://www.readdit.com/r/CaronaApp)
+CaronaApp possui o seu próprio subreddit: [/r/CaronaApp](https://www.reddit.com/r/CaronaApp)
 
 ## Discord
 
