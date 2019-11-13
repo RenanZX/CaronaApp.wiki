@@ -68,3 +68,4 @@ Ou também através dos seguintes comandos:
 `# alter user athene superuser createrole createdb replication;`
 
 4. Volte ao terminal e configure o banco de dados pelo comando: `$ rake db:setup`
+5. Para mais informações sobre o uso do **Postgres**, consulte este [guia de comandos](http://www.postgresqltutorial.com/postgresql-cheat-sheet/)
