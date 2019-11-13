@@ -1,6 +1,8 @@
 ## Processo de Desenvolvimento
 O processo adotado pela equipe de desenvolvimento foi a de [desenvolvimento ágil](https://pt.wikipedia.org/wiki/Desenvolvimento_%C3%A1gil_de_software), acolhemos o método ágil por ser o método mais eficaz em alguns aspectos em relação produtividade.
 
+**Canal de Desenvolvimento:** [Discord CaronaApp](https://discord.me/caronaapp)
+
 ## Estórias de Usuário
 
 É necessário que a estória seja implementadas tão bem quanto transmitidas.Se o contexto e os objetivos estiverem claros, será mais fácil para ser desenvolvida,testada e referenciada.
