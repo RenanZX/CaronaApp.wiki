@@ -55,11 +55,16 @@ A linguagem adotada pela equipe, é a linguagem ruby on rails, é necessário qu
 ### Criação do Banco de Dados
 Esteja certo de que o postgres está efetivamente instalado em sua máquina.
 
-1.Instale a interface da gema do rails: `run $ gem install pg`.
-2.Configure o postgres na aplicação, você pode executar o comando `$ su - postgres` ou `$ sudo -u postgres psql`.
-3.Após executar o comando do postgres, crie o banco: `# create role caronaapp with createdb login passowrd 'caronaapp';`
+1. Instale a interface da gema do rails: `run $ gem install pg`.
+2. Configure o postgres na aplicação, você pode executar o comando `$ su - postgres` ou `$ sudo -u postgres psql`.
+3. Após executar o comando do postgres, crie o banco: `# create role caronaapp with createdb login passowrd 'caronaapp';`
+
 Ou também através dos seguintes comandos:
+
 `# create user caronaapp with passwrod 'caronaapp';`
+
 `# create database caronaapp owner caronaapp;`
+
 `# alter user athene superuser createrole createdb replication;`
-4.Volte ao terminal e configure o banco de dados pelo comando: `$ rake db:setup`
+
+4. Volte ao terminal e configure o banco de dados pelo comando: `$ rake db:setup`
