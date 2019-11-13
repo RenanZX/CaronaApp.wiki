@@ -1,5 +1,5 @@
 ## Processo de Desenvolvimento
-O processo adotado pela equipe de desenvolvimento foi a de [desenvolvimento ágil](https://pt.wikipedia.org/wiki/Desenvolvimento_%C3%A1gil_de_software), acolhemos o método ágil por ser o método mais eficaz em alguns aspectos em relação produtividade.
+O processo adotado pela equipe de desenvolvimento foi a de [desenvolvimento ágil](https://pt.wikipedia.org/wiki/Desenvolvimento_%C3%A1gil_de_software), acolhemos o método ágil por ser o método mais eficaz em alguns aspectos em relação produtividade. Para participar das discussões da equipe, temos um canal IRC na plataforma discord, específico para os desenvolvedores discutirem sobre o desenvolvimento do projeto. 
 
 **Canal de Desenvolvimento:** [Discord CaronaApp](https://discord.me/caronaapp)
 
